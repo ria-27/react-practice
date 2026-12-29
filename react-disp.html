@@ -1,0 +1,24 @@
+<!--minimal amt of code needed to set up react-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="js-container"></div>
+    <!-- through script we can load js code from anywhere on the internet by putting in the url for the src -->
+    <script src="react-basics.js"></script> 
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <script type="text/babel"> //babel is a js compiler that converts jsx(enhanced version of js) into js code that the browser can understand
+        const button=<button>Click me!</button>; //jsx code -- we can write html directly in js code using jsx -- we can also use js expressions inside jsx using curly braces
+        const paragraph=<p>paragraph of text</p>; //jsx code
+        const container = document.querySelector('.js-container'); // gets html element from the website and puts it in the js -- this is the DOM
+        ReactDOM.createRoot(container).render(paragraph); //renders the paragraph in the container
+    </script>
+</body>
+</html>
